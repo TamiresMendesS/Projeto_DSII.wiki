@@ -35,9 +35,11 @@ Estes dois requisitos são necessários, uma vez que o sistema será uma forma d
 
 * **Adicionar ao carrinho:** o usuário seleciona o livro que deseja e o envia para um carrinho, que salvará sua opção até que o usuário confirme ou cancele o processo.
 
-* **Compra/Arrenda livro:** O usuário confirma o processo e seleciona sua forma de pagamento. O sistema confirma o pagamento e devolve a confirmação ao usuário.
+* **Compra/Arrenda livro:** o usuário confirma o processo e seleciona sua forma de pagamento. O sistema confirma o pagamento e devolve a confirmação ao usuário.
 
 * **Realizar pagamento:** o usuário escolhe a forma de pagamento, insere seus dados e confirma compra/aluguel. O sistema recebe o pagamento e confirma processo. O sistema devolve uma nota fiscal de comprovação.
+
+* **Ponto de retirada:** o sistema informa ao usuário o ponto de retirada escolhido pelo vendedor. O usuário se locomove até o local e retira seu livro.
 
 **Caso de uso crítico/mais importante do sistema de forma completa;**
 
