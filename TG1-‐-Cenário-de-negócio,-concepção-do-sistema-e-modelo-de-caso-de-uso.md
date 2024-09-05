@@ -1,4 +1,4 @@
-##  Cenário de negócio / Concepção:
+##  Cenário de negócio / Concepção;
 
 * O problema ou oportunidade percebida:
 
@@ -25,7 +25,7 @@
 Estes dois requisitos são necessários, uma vez que o sistema será uma forma de ponte entre os compartilhamentos de livros e sua falha pode acarretar problemas entre as negociações dos clientes.
 
 
-## Modelo de caso de uso:
+## Modelo de caso de uso;
 
 **Casos de uso de forma resumida;**
 
