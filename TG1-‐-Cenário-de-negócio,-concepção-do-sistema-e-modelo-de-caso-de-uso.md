@@ -53,6 +53,6 @@ Estes dois requisitos são necessários, uma vez que o sistema será uma forma d
 
 **Diagrama de caso de uso UML;**
 
-![Diagrama - Caso de Uso](https://github.com/user-attachments/assets/e9f6f516-eec3-4caf-8341-ed5266e5fed3)
+![Diagrama Caso de Uso](https://github.com/user-attachments/assets/8f9333df-c145-4b90-b9bf-36914266123a)
 
 
