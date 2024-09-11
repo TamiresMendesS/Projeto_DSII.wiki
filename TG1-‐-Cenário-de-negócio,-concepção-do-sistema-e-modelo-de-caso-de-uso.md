@@ -29,7 +29,7 @@ Estes dois requisitos são necessários, uma vez que o sistema será uma forma d
 
 **Casos de uso de forma resumida;**
 
-* **Acessar catálogo:** o usuário, com sua conta no sistema, acessa o catálogo de livros, optando pela opção e comprar ou alugar um livro que esteja disponível.
+* **Visualizar catálogo:** o usuário, com sua conta no sistema, acessa o catálogo de livros, optando pela opção comprar ou alugar um livro que esteja disponível.
 
 * **Precificar livro:** o usuário cadastra seu livro disponível à venda/locação. O sistema adiciona o livro ao catálogo, onde outros usuários poderão ter acesso.
 
@@ -39,14 +39,20 @@ Estes dois requisitos são necessários, uma vez que o sistema será uma forma d
 
 * **Realizar pagamento:** o usuário escolhe a forma de pagamento, insere seus dados e confirma compra/aluguel. O sistema recebe o pagamento e confirma processo. O sistema devolve uma nota fiscal de comprovação.
 
-* **Ponto de retirada:** o sistema informa ao usuário o ponto de retirada escolhido pelo vendedor. O usuário se locomove até o local e retira seu livro.
+* **Marcar retirada:** o vendedor informa ao usuário o local de retirada. O usuário se locomove até o local e retira seu livro.
 
 **Caso de uso crítico/mais importante do sistema de forma completa;**
 
-![CdU](https://github.com/user-attachments/assets/e9d03f9d-0474-404c-a153-e54527de6df6)
-![CdU1](https://github.com/user-attachments/assets/67d392a0-51af-4f00-b694-62f5e271bc70)
+![CdU](https://github.com/user-attachments/assets/e087b1b6-cba6-4306-976d-e266f37a3089)
+
+![CdU P](https://github.com/user-attachments/assets/0a631e26-8fa3-43fb-bed7-c10f98261392)
+
+**Fluxo de Exceção:**
+
+![FdE](https://github.com/user-attachments/assets/0942a84c-4ed0-4807-9830-ee9ee6a204bc)
 
 **Diagrama de caso de uso UML;**
 
-![CasoDeUso](https://github.com/user-attachments/assets/d82c2707-a257-4f9c-99b4-bc644e9f2664)
+![Diagrama - Caso de Uso](https://github.com/user-attachments/assets/e9f6f516-eec3-4caf-8341-ed5266e5fed3)
+
 
