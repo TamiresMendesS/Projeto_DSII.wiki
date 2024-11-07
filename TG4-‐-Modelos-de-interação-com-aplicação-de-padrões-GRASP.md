@@ -9,4 +9,5 @@ Os padrões foram aplicados levando em consideração as funções de cada compo
 * Controlador: O uso do Controlador foi essencial para coordenar a operação do Sistema. É ele quem delega as funções dos demais objetos, recebendo e tratando mensagens de operação.
 * Especialista da Informação: O Formulário é o objeto que tem as informações necessárias para satisfazer a responsabilidade do sistema. É ele quem recebe todas as informações digitadas pelo Vendedor para inserir um Livro no sistema.
 * Acoplamento Baixo: Neste sistema, o Acoplamento Baixo se dá à atribuição de responsabilidades de uma forma menos dependente e com poucas conexões interligadas. As responsabilidades foram atribuídas aos devidos objetos e cada uma realiza o que lhe foi definido de forma dependente.
+* Coesão Alta: Apoiando o Acoplamento Baixo, a Coesão Alta se faz presente neste sistema, atribuindo responsabilidades de forma que não se exceda o volume.
 * Indireção: É o responsável por realizar a ponte entre os componentes e evitar que eles sejam diretamente acoplados, servindo como um mediador.
